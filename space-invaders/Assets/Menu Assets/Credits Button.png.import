@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b27jcunonwpaj"
-path="res://.godot/imported/Credits Button.png-581af96cd35be86a4caa68d5b479f79d.ctex"
+uid="uid://dnv6xfd5l60vh"
+path="res://.godot/imported/Credits button.png-9cb0d4d642e63352ade43b4ace189d21.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Menu Assets/Credits Button.png"
-dest_files=["res://.godot/imported/Credits Button.png-581af96cd35be86a4caa68d5b479f79d.ctex"]
+source_file="res://Assets/Menu Assets/Credits button.png"
+dest_files=["res://.godot/imported/Credits button.png-9cb0d4d642e63352ade43b4ace189d21.ctex"]
 
 [params]
 

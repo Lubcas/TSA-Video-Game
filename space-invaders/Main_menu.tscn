@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://cmsvo7gxethck"]
+[gd_scene load_steps=17 format=3 uid="uid://cmsvo7gxethck"]
 
 [ext_resource type="Shader" uid="uid://dbn8wymv285ed" path="res://Scroll.gdshader" id="1_56ax1"]
 [ext_resource type="Texture2D" uid="uid://cpcke455kk5nb" path="res://Assets/Menu Assets/BetterPlanets.png" id="2_ljai8"]
@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://bt2q1n38l45qg" path="res://Assets/Menu Assets/start button hover.png" id="11_25p2b"]
 [ext_resource type="AudioStream" uid="uid://bjshnce1iyrmn" path="res://Assets/SFX/enter sound.ogg" id="12_j4lre"]
 [ext_resource type="Texture2D" uid="uid://bc4mneyrhayru" path="res://Assets/Menu Assets/Spage Angels Logo.png" id="12_kntsg"]
+[ext_resource type="Script" uid="uid://dnwf4n44mbwuo" path="res://start_button.gd" id="12_l05ls"]
 [ext_resource type="AudioStream" uid="uid://da6akpkmmsloc" path="res://Assets/Music/Stargazer (1).mp3" id="12_ljai8"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_minev"]
@@ -88,6 +89,7 @@ scale = Vector2(0.3, 0.3)
 texture_normal = ExtResource("9_dacnh")
 texture_pressed = ExtResource("2_rlxw3")
 texture_hover = ExtResource("11_25p2b")
+script = ExtResource("12_l05ls")
 
 [node name="AudioStreamPlayer2D2" type="AudioStreamPlayer2D" parent="StartButton"]
 position = Vector2(0, 570)
@@ -111,3 +113,5 @@ texture = ExtResource("12_kntsg")
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
 stream = ExtResource("12_ljai8")
 autoplay = true
+
+[connection signal="pressed" from="StartButton" to="StartButton" method="_on_pressed"]

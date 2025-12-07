@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cp54c2pt11rmc"
-path="res://.godot/imported/Start Button Hover.png-1e79ae30d911152795ccb38f842048f7.ctex"
+uid="uid://bt2q1n38l45qg"
+path="res://.godot/imported/start button hover.png-6088b045633773175a3f65f194997946.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Menu Assets/Start Button Hover.png"
-dest_files=["res://.godot/imported/Start Button Hover.png-1e79ae30d911152795ccb38f842048f7.ctex"]
+source_file="res://Assets/Menu Assets/start button hover.png"
+dest_files=["res://.godot/imported/start button hover.png-6088b045633773175a3f65f194997946.ctex"]
 
 [params]
 

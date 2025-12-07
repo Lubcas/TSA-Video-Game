@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuinyd72no7tj"
-path="res://.godot/imported/Credits Button Hover.png-ac9108e78796cc2004b4e0ecf7a1aa80.ctex"
+uid="uid://dagp0t5vxe3uq"
+path="res://.godot/imported/Credits button hover.png-e41bc2ecef9073a39364dd8fb0cff324.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Menu Assets/Credits Button Hover.png"
-dest_files=["res://.godot/imported/Credits Button Hover.png-ac9108e78796cc2004b4e0ecf7a1aa80.ctex"]
+source_file="res://Assets/Menu Assets/Credits button hover.png"
+dest_files=["res://.godot/imported/Credits button hover.png-e41bc2ecef9073a39364dd8fb0cff324.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwam1tq4k3yb"
-path="res://.godot/imported/Option Button.png-4852042c1b3d094f594c3db0bedabffa.ctex"
+uid="uid://b0blxrgd57701"
+path="res://.godot/imported/Option button.png-f25c3cfea6c6f30035b46c30e5a3c44d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Menu Assets/Option Button.png"
-dest_files=["res://.godot/imported/Option Button.png-4852042c1b3d094f594c3db0bedabffa.ctex"]
+source_file="res://Assets/Menu Assets/Option button.png"
+dest_files=["res://.godot/imported/Option button.png-f25c3cfea6c6f30035b46c30e5a3c44d.ctex"]
 
 [params]
 

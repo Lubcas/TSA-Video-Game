@@ -1,0 +1,47 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1765128087
+character.gd::GDScript::1710252716363432506::1765127941::0::1::::<>Sprite2D<><>0<>0<><>::
+game.tscn::PackedScene::4544723231715109670::1765127968::0::1::::<><><>0<>0<><>::uid://brg7v00majlum::::res://Assets/Character Assets/Alined_rocket_sprite_sheet.png<>uid://cck4kd7i8mpfw::::res://game.gd
+icon.svg::CompressedTexture2D::2093301234742123947::1764163657::1764164009::1::::<><><>0<>0<>bfe3cb8a13ef77b5c3e45ff4a5c021f8<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+main_menu.gd::GDScript::594224258451972593::1764165798::0::1::::<>Control<><>0<>0<><>::
+Main_menu.tscn::PackedScene::5653568039645577122::1764166016::0::1::::<><><>0<>0<><>::uid://dbn8wymv285ed::::res://Scroll.gdshader<>uid://cpcke455kk5nb::::res://Assets/Menu Assets/BetterPlanets.png<>uid://bl4epceb4rcpa::::res://Assets/Menu Assets/start button pressed.png<>uid://b0blxrgd57701::::res://Assets/Menu Assets/Option button.png<>uid://hi1xgl8dsa8d::::res://Assets/Menu Assets/Option button pressed.png<>uid://cqrnlgmn36ogh::::res://Assets/Menu Assets/Option button hover.png<>uid://dnv6xfd5l60vh::::res://Assets/Menu Assets/Credits button.png<>uid://ddp5duqrntqr::::res://Assets/Menu Assets/Credits button pressed.png<>uid://dagp0t5vxe3uq::::res://Assets/Menu Assets/Credits button hover.png<>uid://ddbkayok2eg11::::res://Assets/Menu Assets/start button.png<>uid://bt2q1n38l45qg::::res://Assets/Menu Assets/start button hover.png<>uid://bjshnce1iyrmn::::res://Assets/SFX/enter sound.ogg<>uid://bc4mneyrhayru::::res://Assets/Menu Assets/Spage Angels Logo.png<>uid://dnwf4n44mbwuo::::res://start_button.gd<>uid://da6akpkmmsloc::::res://Assets/Music/Stargazer (1).mp3
+node.tscn::PackedScene::2391253793695788470::1764165371::0::1::::<><><>0<>0<><>::
+node_2d.tscn::PackedScene::2864607606461966783::1764165474::0::1::::<><><>0<>0<><>::
+game.gd::GDScript::4935641690344004460::1765128087::0::1::::<>Area2D<><>0<>0<><>::
+Scroll.gdshader::Shader::7258332033836926939::1764163657::0::1::::<><><>0<>0<><>::
+start_button.gd::GDScript::8117489430886722230::1764166016::0::1::::<>TextureButton<><>0<>0<><>::
+::res://Assets/::1764163656
+::res://Assets/Character Assets/::1765126287
+Alined_rocket_sprite_sheet.png::CompressedTexture2D::3593999089753996136::1765126286::1765126287::1::::<><><>0<>0<>849d327cdf846e7c4e2ced2cb7d443c2<>res://.godot/imported/Alined_rocket_sprite_sheet.png-03ab34cb8c47770fa967fb00997cd909.ctex::
+Rocket_1-removebg-preview.png::CompressedTexture2D::5935607030785234153::1764163655::1764164009::1::::<><><>0<>0<>c7df852672bb9823fbae2d7a492d86b1<>res://.godot/imported/Rocket_1-removebg-preview.png-cf183ca30f7fa295583051590b62d157.ctex::
+Rocket_2-removebg-preview.png::CompressedTexture2D::8463974749829531054::1764163655::1764164009::1::::<><><>0<>0<>8a591a0f8089350c57551aa4eed2e371<>res://.godot/imported/Rocket_2-removebg-preview.png-066f5c1d24cdba0ae4cff2a04848ecd4.ctex::
+Rocket_3-removebg-preview.png::CompressedTexture2D::5554935539297800452::1764163655::1764164009::1::::<><><>0<>0<>e34db6059fab5ecbbb5cd868cc37a598<>res://.godot/imported/Rocket_3-removebg-preview.png-df567707f8eaa9e4e2684755dd8fc718.ctex::
+Rocket_4-removebg-preview.png::CompressedTexture2D::8295199903491416456::1764163655::1764164009::1::::<><><>0<>0<>b52828add941ac3f953c4a48fb1a9d5a<>res://.godot/imported/Rocket_4-removebg-preview.png-82273224378f276dfbf457a2ac8fcaba.ctex::
+::res://Assets/Menu Assets/::1764164009
+BetterPlanets.png::CompressedTexture2D::5830418661466232547::1764163655::1764164009::1::::<><><>0<>0<>77fe5cbf283cf8a2609a2e85894dbcbd<>res://.godot/imported/BetterPlanets.png-a4319e07225264ff5f2759deaec6d2e7.ctex::
+Credits button hover.png::CompressedTexture2D::7172604762615636312::1764163655::1764164009::1::::<><><>0<>0<>bd4c6bb26491ac3c181675bf6c6c93b6<>res://.godot/imported/Credits button hover.png-e41bc2ecef9073a39364dd8fb0cff324.ctex::
+Credits button pressed.png::CompressedTexture2D::217724182101277045::1764163655::1764164009::1::::<><><>0<>0<>f575d2886000faa0066d3bb82d4197df<>res://.godot/imported/Credits button pressed.png-fcc2f7978b0068f1749086e210c71687.ctex::
+Credits button.png::CompressedTexture2D::8116992519874726877::1764163656::1764164009::1::::<><><>0<>0<>481299ec0424ec4cef42255b29b940a9<>res://.godot/imported/Credits button.png-9cb0d4d642e63352ade43b4ace189d21.ctex::
+Option button hover.png::CompressedTexture2D::5931766586359720931::1764163656::1764164009::1::::<><><>0<>0<>16e41a889882e69f84f2d0e40dacf075<>res://.godot/imported/Option button hover.png-8e36ff671094da51e77e6d4cc2996b37.ctex::
+Option button pressed.png::CompressedTexture2D::509456976207481605::1764163656::1764164009::1::::<><><>0<>0<>489615b4c0ff538c7ee742abb210e2b1<>res://.godot/imported/Option button pressed.png-4474f5a7628b4a3c7c11d7a6bd05d50f.ctex::
+Option button.png::CompressedTexture2D::4143916014921685036::1764163656::1764164009::1::::<><><>0<>0<>f5407240f640f66789ec021000687da1<>res://.godot/imported/Option button.png-f25c3cfea6c6f30035b46c30e5a3c44d.ctex::
+Spage Angels Logo.png::CompressedTexture2D::2587417393021352006::1764163656::1764164009::1::::<><><>0<>0<>36ce73bb298f2f4a4582ba3ac8d2cd30<>res://.godot/imported/Spage Angels Logo.png-22b6b21c1c96ca211f9e92916a554a93.ctex::
+sr5zd40febac82aws3.png::CompressedTexture2D::5030517285281148295::1764163656::1764164009::1::::<><><>0<>0<>3a6ccaee1c48f02ef2029dd7ce662e9e<>res://.godot/imported/sr5zd40febac82aws3.png-6897b1a05101c367c652898da169a082.ctex::
+start button hover.png::CompressedTexture2D::3776765542274440278::1764163656::1764164009::1::::<><><>0<>0<>cefae6bea9ae713e9c29090574b2c9e7<>res://.godot/imported/start button hover.png-6088b045633773175a3f65f194997946.ctex::
+start button pressed.png::CompressedTexture2D::3218634684769608190::1764163656::1764164009::1::::<><><>0<>0<>d03db34a8b724a82f1314e5b0aab13c7<>res://.godot/imported/start button pressed.png-4649bb80778d00ed868ec33d639d320b.ctex::
+start button.png::CompressedTexture2D::7372501412353390390::1764163656::1764164009::1::::<><><>0<>0<>82ccdb5569632b28703f7671b2ed5199<>res://.godot/imported/start button.png-ab9206ffc3dba04bf124790688a9f37d.ctex::
+::res://Assets/Menu Assets/Menu Assets/::1764164010
+Credits Button Hover.png::CompressedTexture2D::6193965650387517999::1764163656::1764164010::1::::<><><>0<>0<>37a1d1f36d6ddce8b4caa10aef5371f9<>res://.godot/imported/Credits Button Hover.png-90da2164ef745ed34de7800b51b33c06.ctex::
+Credits Button Pressed.png::CompressedTexture2D::5164401659890117736::1764163656::1764164009::1::::<><><>0<>0<>c837b5793d46df53b7c2413c95f919e6<>res://.godot/imported/Credits Button Pressed.png-feb36ae2489fc16628f81496377729da.ctex::
+Credits Button.png::CompressedTexture2D::4348130645776406853::1764163656::1764164009::1::::<><><>0<>0<>add37de9afbd23161ec3cd917910c654<>res://.godot/imported/Credits Button.png-d6756cd49d5e12500acfa64e4ddb6e58.ctex::
+Option Button Hover.png::CompressedTexture2D::1346418060342585557::1764163656::1764164009::1::::<><><>0<>0<>e5c2151566522029c19d35d98a2e14b8<>res://.godot/imported/Option Button Hover.png-0f1132e34f88439d021d1cb3d5ac6c00.ctex::
+Option Button Pressed.png::CompressedTexture2D::8228179669503629197::1764163656::1764164009::1::::<><><>0<>0<>ac712efa5286f8c55e75c87f15b541d0<>res://.godot/imported/Option Button Pressed.png-ce91cc19cae5a7568a6b563043c1599c.ctex::
+Option Button.png::CompressedTexture2D::115627979478740609::1764163656::1764164009::1::::<><><>0<>0<>fd43410b03a9892cb93ad399bcdc66e8<>res://.godot/imported/Option Button.png-9c2984f374ccab22d722023a7b90cf2a.ctex::
+Space Angels.png::CompressedTexture2D::3182674192970944467::1764163656::1764164010::1::::<><><>0<>0<>ed0045aea4b4a2ba311187b684a4a917<>res://.godot/imported/Space Angels.png-48a0cf4d9a71234210d19766afeafb3b.ctex::
+Start Button Hover.png::CompressedTexture2D::5889371161158098286::1764163656::1764164009::1::::<><><>0<>0<>4394fa79ede4095fb6029af360e0ed47<>res://.godot/imported/Start Button Hover.png-b4785299c5d0258138998ebeb79601b1.ctex::
+start button pressed.png::CompressedTexture2D::8676934560431676543::1764163656::1764164009::1::::<><><>0<>0<>bc18fe7534445930748bc68d114249e3<>res://.godot/imported/start button pressed.png-4f787e8e161f9cac199b01941ebe8f3d.ctex::
+Start Button.png::CompressedTexture2D::8253204161399625479::1764163656::1764164009::1::::<><><>0<>0<>78f0d26559b48da8606be4747dcbc586<>res://.godot/imported/Start Button.png-d6e3034aae6e863886ef06e95b81eb24.ctex::
+::res://Assets/Music/::1764164008
+Stargazer (1).mp3::AudioStreamMP3::7223276423254483290::1764163656::1764164008::1::::<><><>0<>0<>6e6b8435051a5b9c69e88ff5d4693f19<>res://.godot/imported/Stargazer (1).mp3-fdea538605ac42fbd79b11633855c6e7.mp3str::
+::res://Assets/SFX/::1764164009
+enter sound.ogg::AudioStreamOggVorbis::3055727422697490409::1764163656::1764164009::1::::<><><>0<>0<>da91bb879616195daf9e17fbd6cbd0bb<>res://.godot/imported/enter sound.ogg-8fa67f59cc7e9fcde803b8263684b20e.oggvorbisstr::
