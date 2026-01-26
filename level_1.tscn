@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://wx0i2bn1apt8"]
+
+[ext_resource type="Script" uid="uid://wvwajsiaa4vf" path="res://Scenes/level_1.gd" id="1_vk57k"]
+[ext_resource type="Script" uid="uid://fo6u4d6whgom" path="res://Scenes/boundary_walls.gd" id="2_8ffim"]
+
+[node name="Level 1" type="Node2D"]
+script = ExtResource("1_vk57k")
+
+[node name="Area2D" type="TileMap" parent="."]
+format = 2
+
+[node name="Player" type="CharacterBody2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+
+[node name="Boundary Walls" type="Node2D" parent="."]
+script = ExtResource("2_8ffim")

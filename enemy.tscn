@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://ck2coio70v5yg"]
+
+[ext_resource type="Script" uid="uid://d4gc1bwki4b6x" path="res://Scenes/enemypart2.gd" id="1_hghv2"]
+[ext_resource type="Texture2D" uid="uid://pknvrk0r45yu" path="res://Assets/invader enemy.png" id="2_1f0kj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_afpow"]
+size = Vector2(25.969803, 33.908)
+
+[node name="Enemy" type="Area2D"]
+position = Vector2(816, 444)
+collision_layer = 4
+collision_mask = 34
+script = ExtResource("1_hghv2")
+
+[node name="SPrite 2d" type="Sprite2D" parent="."]
+position = Vector2(194, 145)
+texture = ExtResource("2_1f0kj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+editor_description = "This is the sample sqaure for the enemy"
+position = Vector2(194.5, 142)
+scale = Vector2(9.280009, 6.96001)
+shape = SubResource("RectangleShape2D_afpow")
+debug_color = Color(7.2196126e-06, 0.58226126, 0.79383284, 0.41960785)

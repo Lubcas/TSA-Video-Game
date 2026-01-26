@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://bkrexd0l1cbsq"]
+
+[ext_resource type="Script" uid="uid://b2xgm077c1hx" path="res://Scenes/player_bullet.gd" id="1_65pnx"]
+[ext_resource type="Texture2D" uid="uid://d3630rnok1lir" path="res://Assets/sample sprite.png" id="2_38ect"]
+
+[node name="PlayerBullet" type="Node2D"]
+position = Vector2(-4, -2)
+script = ExtResource("1_65pnx")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(94.17733, 0)
+scale = Vector2(56.22549, 43.71381)
+texture = ExtResource("2_38ect")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]

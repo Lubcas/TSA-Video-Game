@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://fvn3iljjok1y"]
+
+[ext_resource type="Texture2D" uid="uid://btylvc762a7xt" path="res://Invaders/space invader enemy.jpg" id="1_ng2sq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ctdqs"]
+size = Vector2(555, 422)
+
+[node name="Invader" type="Area2D"]
+collision_layer = 4
+collision_mask = 34
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1644, 904)
+texture = ExtResource("1_ng2sq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(1648.5, 911)
+shape = SubResource("RectangleShape2D_ctdqs")

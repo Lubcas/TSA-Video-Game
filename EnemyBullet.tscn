@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://crulge2dscff1"]
+
+[ext_resource type="Script" uid="uid://bta47n6tobi12" path="res://Scenes/enemy_bullet.gd" id="1_ymxas"]
+
+[node name="EnemyBullet" type="Node2D"]
+script = ExtResource("1_ymxas")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://b77s22vvmr5n4"]
+
+[ext_resource type="PackedScene" uid="uid://npm8enq8ngs3" path="res://Scenes/Player.tscn" id="1_foulm"]
+[ext_resource type="PackedScene" uid="uid://ck2coio70v5yg" path="res://Scenes/enemy.tscn" id="2_h5d2w"]
+
+[node name="EnemyTest" type="Node2D"]
+
+[node name="Player" parent="." instance=ExtResource("1_foulm")]
+
+[node name="Enemy" parent="." instance=ExtResource("2_h5d2w")]
